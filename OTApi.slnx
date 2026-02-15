@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OTApi.tests/OTApi.tests.csproj" Id="0c7738bf-62c8-4bcc-88f9-9501584db3ce" />
+  <Project Path="OTApi/OTApi.csproj" />
+</Solution>

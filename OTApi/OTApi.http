@@ -1,0 +1,9 @@
+@OTApi_HostAddress = http://localhost:5189
+
+GET {{OTApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{OTApi_HostAddress}}/questions/
+Accept: application/json
